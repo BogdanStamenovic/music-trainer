@@ -16,3 +16,8 @@ install:
       - bash scripts/lifecycle.sh remove
 command:
   linux: bin/music-trainer
+
+dependencies:
+  - curl
+  - node
+  - npm
